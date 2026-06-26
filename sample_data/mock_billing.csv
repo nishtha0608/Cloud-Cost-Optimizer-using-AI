@@ -1,0 +1,74 @@
+lineItem/UsageStartDate,lineItem/UsageEndDate,lineItem/ProductCode,lineItem/UsageType,lineItem/Operation,lineItem/ResourceId,product/region,lineItem/UsageAmount,lineItem/UnblendedCost,lineItem/LineItemType,lineItem/LineItemDescription,product/instanceType
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:m5.2xlarge,RunInstances,i-0a1b2c3d4e5f60001,us-east-1,720.0,311.04,Usage,Amazon EC2 Running Linux/UNIX m5.2xlarge,m5.2xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:m5.2xlarge,RunInstances,i-0a1b2c3d4e5f60002,us-east-1,720.0,311.04,Usage,Amazon EC2 Running Linux/UNIX m5.2xlarge,m5.2xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:m5.xlarge,RunInstances,i-0a1b2c3d4e5f60003,us-east-1,720.0,155.52,Usage,Amazon EC2 Running Linux/UNIX m5.xlarge,m5.xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:m5.xlarge,RunInstances,i-0a1b2c3d4e5f60004,us-east-1,720.0,155.52,Usage,Amazon EC2 Running Linux/UNIX m5.xlarge,m5.xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:t3.large,RunInstances,i-0a1b2c3d4e5f60005,us-east-1,720.0,60.34,Usage,Amazon EC2 Running Linux/UNIX t3.large,t3.large
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:t3.large,RunInstances,i-0a1b2c3d4e5f60006,us-east-1,720.0,60.34,Usage,Amazon EC2 Running Linux/UNIX t3.large,t3.large
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:t3.large,RunInstances,i-0a1b2c3d4e5f60007,us-east-1,720.0,60.34,Usage,Amazon EC2 Running Linux/UNIX t3.large,t3.large
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:c5.4xlarge,RunInstances,i-0a1b2c3d4e5f60008,us-west-2,720.0,556.85,Usage,Amazon EC2 Running Linux/UNIX c5.4xlarge,c5.4xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:c5.2xlarge,RunInstances,i-0a1b2c3d4e5f60009,us-west-2,720.0,278.40,Usage,Amazon EC2 Running Linux/UNIX c5.2xlarge,c5.2xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:r5.xlarge,RunInstances,i-0a1b2c3d4e5f60010,us-east-1,720.0,181.90,Usage,Amazon EC2 Running Linux/UNIX r5.xlarge,r5.xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:m5.2xlarge,RunInstances,i-0idle001,us-east-1,72.0,31.10,Usage,Amazon EC2 Running Linux/UNIX m5.2xlarge (idle),m5.2xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,BoxUsage:c5.4xlarge,RunInstances,i-0idle002,eu-west-1,48.0,37.12,Usage,Amazon EC2 Running Linux/UNIX c5.4xlarge (idle),c5.4xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,EBS:VolumeUsage.gp3,CreateVolume,vol-0a1b2c3d001,us-east-1,4320.0,48.38,Usage,Amazon EC2 EBS volume gp3,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,EBS:VolumeUsage.gp3,CreateVolume,vol-0a1b2c3d002,us-east-1,7200.0,80.64,Usage,Amazon EC2 EBS volume gp3,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,EBS:VolumeUsage.io1,CreateVolume,vol-0a1b2c3d003,us-east-1,2000.0,145.00,Usage,Amazon EC2 EBS volume io1,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,DataTransfer-Out-Bytes,DataTransfer,dt-ec2-001,us-east-1,15000.0,135.00,Usage,AWS Data Transfer Out from EC2,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEC2,DataTransfer-Regional-Bytes,DataTransfer,dt-ec2-002,us-east-1,8000.0,16.00,Usage,AWS Regional Data Transfer,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonRDS,InstanceUsage:db.r6g.2xlarge,CreateDBInstance,db-prod-postgres-01,us-east-1,720.0,587.52,Usage,Amazon RDS PostgreSQL db.r6g.2xlarge Multi-AZ,db.r6g.2xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonRDS,InstanceUsage:db.r6g.xlarge,CreateDBInstance,db-prod-mysql-01,us-east-1,720.0,293.76,Usage,Amazon RDS MySQL db.r6g.xlarge,db.r6g.xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonRDS,InstanceUsage:db.t3.xlarge,CreateDBInstance,db-staging-01,us-east-1,720.0,128.80,Usage,Amazon RDS PostgreSQL db.t3.xlarge (staging),db.t3.xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonRDS,InstanceUsage:db.t3.medium,CreateDBInstance,db-dev-01,us-east-1,720.0,53.28,Usage,Amazon RDS MySQL db.t3.medium (dev),db.t3.medium
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonRDS,RDS:GP2-Storage,CreateDBInstance,db-storage-001,us-east-1,500.0,57.50,Usage,Amazon RDS storage gp2,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonRDS,RDS:IOPS,CreateDBInstance,db-iops-001,us-east-1,3000.0,30.00,Usage,Amazon RDS provisioned IOPS,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonS3,TimedStorage-ByteHrs,PutObject,my-production-bucket,us-east-1,215040.0,4.94,Usage,Amazon S3 Standard Storage,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonS3,TimedStorage-ByteHrs,PutObject,my-backup-bucket,us-east-1,3072000.0,70.66,Usage,Amazon S3 Standard Storage (backups),
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonS3,DataTransfer-Out-Bytes,GetObject,my-production-bucket,us-east-1,12800.0,115.20,Usage,Amazon S3 Data Transfer Out,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonS3,Requests-Tier1,PutObject,my-production-bucket,us-east-1,5000000.0,25.00,Usage,Amazon S3 PUT requests,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonS3,Requests-Tier2,GetObject,my-production-bucket,us-east-1,50000000.0,20.00,Usage,Amazon S3 GET requests,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonS3,TimedStorage-ByteHrs,PutObject,my-logs-bucket,us-east-1,512000.0,11.76,Usage,Amazon S3 Standard Storage (logs),
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonCloudFront,DataTransfer-Out-Bytes,GetObject,cloudfront-dist-001,us-east-1,51200.0,430.08,Usage,Amazon CloudFront Data Transfer,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonCloudFront,Requests,GetObject,cloudfront-dist-001,us-east-1,100000000.0,75.00,Usage,Amazon CloudFront HTTPS Requests,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AWSLambda,Lambda-GB-Second,Invoke,function-api-handler,us-east-1,12800000.0,213.33,Usage,AWS Lambda GB-Second compute,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AWSLambda,Lambda-Request,Invoke,function-api-handler,us-east-1,8000000.0,16.00,Usage,AWS Lambda requests,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AWSLambda,Lambda-GB-Second,Invoke,function-data-processor,us-east-1,6400000.0,106.67,Usage,AWS Lambda GB-Second compute,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AWSLambda,Lambda-Request,Invoke,function-data-processor,us-east-1,2000000.0,4.00,Usage,AWS Lambda requests,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonDynamoDB,TimedStorage-ByteHrs,PutItem,table-users,us-east-1,107374.0,24.99,Usage,Amazon DynamoDB Storage,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonDynamoDB,WriteCapacityUnit-Hrs,PutItem,table-users,us-east-1,43200.0,216.00,Usage,Amazon DynamoDB provisioned WCU,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonDynamoDB,ReadCapacityUnit-Hrs,GetItem,table-users,us-east-1,216000.0,216.00,Usage,Amazon DynamoDB provisioned RCU,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonDynamoDB,TimedStorage-ByteHrs,PutItem,table-sessions,us-east-1,53687.0,12.50,Usage,Amazon DynamoDB Storage,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonElastiCache,NodeUsage:cache.r6g.xlarge,CreateCacheCluster,redis-prod-cluster,us-east-1,1440.0,306.72,Usage,Amazon ElastiCache Redis cache.r6g.xlarge,cache.r6g.xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonElastiCache,NodeUsage:cache.t3.medium,CreateCacheCluster,redis-dev-cluster,us-east-1,720.0,47.52,Usage,Amazon ElastiCache Redis cache.t3.medium,cache.t3.medium
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEKS,AmazonEKS-Hours,CreateCluster,eks-prod-cluster,us-east-1,720.0,72.00,Usage,Amazon EKS cluster,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonEKS,AmazonEKS-Hours,CreateCluster,eks-staging-cluster,us-east-1,720.0,72.00,Usage,Amazon EKS cluster,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonRoute53,DNS-Queries,ListResourceRecordSets,hosted-zone-prod,us-east-1,50000000.0,20.00,Usage,Amazon Route 53 DNS queries,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonRoute53,HostedZone,CreateHostedZone,hosted-zone-prod,us-east-1,3.0,1.50,Usage,Amazon Route 53 hosted zone,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonCloudWatch,TimedStorage-ByteHrs,PutMetricData,log-group-app,us-east-1,512.0,2.50,Usage,Amazon CloudWatch Logs Storage,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonCloudWatch,DataProcessing-Bytes,FilterLogEvents,log-group-app,us-east-1,5120.0,2.56,Usage,Amazon CloudWatch Logs data processing,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonCloudWatch,MetricMonitorUsage,PutMetricAlarm,alarm-prod,us-east-1,25.0,0.25,Usage,Amazon CloudWatch custom metrics,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AWSSecretsManager,AWSSecretsManager-Secret,GetSecretValue,secret-db-prod,us-east-1,12.0,4.80,Usage,AWS Secrets Manager,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonSNS,DeliveryAttempts-HTTP,Publish,topic-notifications,us-east-1,1000000.0,0.50,Usage,Amazon SNS notifications,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonSQS,Request,SendMessage,queue-tasks,us-east-1,5000000.0,2.00,Usage,Amazon SQS requests,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonVPC,VpcEndpoint-Hours,CreateVpcEndpoint,vpce-001,us-east-1,720.0,5.04,Usage,AWS PrivateLink VPC Endpoint,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonVPC,NatGateway-Hours,CreateNatGateway,nat-001,us-east-1,720.0,33.12,Usage,Amazon VPC NAT Gateway hourly,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonVPC,NatGateway-Bytes,CreateNatGateway,nat-001,us-east-1,4096.0,18.35,Usage,Amazon VPC NAT Gateway data processed,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AWSKeyManagementService,KMS-Requests,Encrypt,key-prod-001,us-east-1,200000.0,0.60,Usage,AWS KMS API requests,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AWSKeyManagementService,KMS-Keys,CreateKey,key-prod-001,us-east-1,3.0,3.00,Usage,AWS KMS customer managed keys,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonOpenSearchService,ESInstance:r6g.2xlarge.search,CreateDomain,search-prod,us-east-1,720.0,652.32,Usage,Amazon OpenSearch r6g.2xlarge,r6g.2xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonSageMaker,ml.m5.xlarge,CreateTrainingJob,training-job-001,us-east-1,48.0,6.46,Usage,Amazon SageMaker ml.m5.xlarge training,ml.m5.xlarge
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonSageMaker,Notebook-Instance:ml.t3.medium,CreateNotebookInstance,notebook-dev,us-east-1,336.0,24.19,Usage,Amazon SageMaker notebook ml.t3.medium,ml.t3.medium
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AWSGlue,ETL-Glue-DPU-Hour,StartJobRun,glue-etl-job,us-east-1,80.0,35.20,Usage,AWS Glue ETL DPU-hour,
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonRedshift,Node:dc2.large,CreateCluster,redshift-analytics,us-east-1,1440.0,360.00,Usage,Amazon Redshift dc2.large,dc2.large
+2024-11-01T00:00:00Z,2024-11-30T23:59:59Z,AmazonECR,TimedStorage-ByteHrs,PutImage,ecr-repo-app,us-east-1,10240.0,1.02,Usage,Amazon ECR storage,
+2024-11-05T00:00:00Z,2024-11-05T23:59:59Z,AmazonEC2,BoxUsage:m5.2xlarge,RunInstances,i-0a1b2c3d4e5f60001,us-east-1,24.0,10.37,Usage,Amazon EC2 Running Linux/UNIX m5.2xlarge,m5.2xlarge
+2024-11-06T00:00:00Z,2024-11-06T23:59:59Z,AmazonEC2,BoxUsage:m5.2xlarge,RunInstances,i-0a1b2c3d4e5f60001,us-east-1,24.0,10.37,Usage,Amazon EC2 Running Linux/UNIX m5.2xlarge,m5.2xlarge
+2024-11-07T00:00:00Z,2024-11-07T23:59:59Z,AmazonEC2,BoxUsage:m5.2xlarge,RunInstances,i-0a1b2c3d4e5f60001,us-east-1,24.0,10.37,Usage,Amazon EC2 Running Linux/UNIX m5.2xlarge,m5.2xlarge
+2024-11-08T00:00:00Z,2024-11-08T23:59:59Z,AmazonRDS,InstanceUsage:db.r6g.2xlarge,CreateDBInstance,db-prod-postgres-01,us-east-1,24.0,19.58,Usage,Amazon RDS PostgreSQL db.r6g.2xlarge,db.r6g.2xlarge
+2024-11-09T00:00:00Z,2024-11-09T23:59:59Z,AmazonS3,TimedStorage-ByteHrs,PutObject,my-production-bucket,us-east-1,7168.0,0.16,Usage,Amazon S3 Standard Storage,
+2024-11-10T00:00:00Z,2024-11-10T23:59:59Z,AmazonCloudFront,DataTransfer-Out-Bytes,GetObject,cloudfront-dist-001,us-east-1,1750.0,14.70,Usage,Amazon CloudFront Data Transfer,
+2024-11-11T00:00:00Z,2024-11-11T23:59:59Z,AWSLambda,Lambda-GB-Second,Invoke,function-api-handler,us-east-1,430000.0,7.17,Usage,AWS Lambda GB-Second compute,
+2024-11-12T00:00:00Z,2024-11-12T23:59:59Z,AmazonEC2,BoxUsage:c5.4xlarge,RunInstances,i-0a1b2c3d4e5f60008,us-west-2,24.0,18.56,Usage,Amazon EC2 Running Linux/UNIX c5.4xlarge,c5.4xlarge
+2024-11-13T00:00:00Z,2024-11-13T23:59:59Z,AmazonRDS,InstanceUsage:db.r6g.xlarge,CreateDBInstance,db-prod-mysql-01,us-east-1,24.0,9.79,Usage,Amazon RDS MySQL db.r6g.xlarge,db.r6g.xlarge
+2024-11-14T00:00:00Z,2024-11-14T23:59:59Z,AmazonOpenSearchService,ESInstance:r6g.2xlarge.search,CreateDomain,search-prod,us-east-1,24.0,21.74,Usage,Amazon OpenSearch r6g.2xlarge,r6g.2xlarge
+2024-11-15T00:00:00Z,2024-11-15T23:59:59Z,AmazonElastiCache,NodeUsage:cache.r6g.xlarge,CreateCacheCluster,redis-prod-cluster,us-east-1,48.0,10.22,Usage,Amazon ElastiCache Redis,cache.r6g.xlarge

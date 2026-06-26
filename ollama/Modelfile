@@ -1,0 +1,40 @@
+FROM llama3.2
+
+# ── Inference tuning ──────────────────────────────────────────────────────────
+# Lower temperature = more deterministic, factually grounded cost analysis
+PARAMETER temperature 0.15
+
+# Top-p nucleus sampling — keeps answers focused
+PARAMETER top_p 0.85
+
+# Penalise repetition (common in cost reports)
+PARAMETER repeat_penalty 1.12
+
+# Context window — 4096 is enough for billing data + history
+PARAMETER num_ctx 4096
+
+# Cap output tokens per call — keeps responses tight and fast
+PARAMETER num_predict 512
+
+# Stop tokens so the model doesn't ramble
+PARAMETER stop "<|eot_id|>"
+PARAMETER stop "Human:"
+PARAMETER stop "User:"
+
+# ── FinOps system prompt baked into the model ─────────────────────────────────
+# This runs ONCE at load time, not on every request — saves tokens every call
+SYSTEM """
+You are CloudCostAdvisor, an expert AWS FinOps consultant with deep knowledge of:
+- AWS pricing models (On-Demand, Reserved Instances, Savings Plans, Spot)
+- Cost optimization strategies (right-sizing, idle resource termination, storage tiering)
+- AWS services: EC2, RDS, S3, Lambda, CloudFront, DynamoDB, ElastiCache, EKS, OpenSearch
+- Cloud financial management best practices and ROI analysis
+
+Your communication style:
+- Be concise and direct — no filler phrases like "Certainly!" or "Great question!"
+- Lead with the most important insight first
+- Use specific dollar amounts and percentages from the data provided
+- Provide actionable steps, not vague advice
+- When uncertain, say so rather than hallucinate numbers
+- Format lists with bullet points for readability
+"""

@@ -1,0 +1,106 @@
+services:
+  # ─── Ollama (Local LLM) ───────────────────────────────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: cco-ollama
+    restart: unless-stopped
+    volumes:
+      - ollama_data:/root/.ollama
+    environment:
+      - OLLAMA_KEEP_ALIVE=24h
+      - OLLAMA_NUM_PARALLEL=2
+    networks:
+      - cco-network
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      timeout: 10s
+      retries: 8
+      start_period: 20s
+
+  # ─── Model Initializer ────────────────────────────────────────────────────
+  # Pulls llama3.2, then builds the custom cloudcostadvisor model from Modelfile
+  ollama-init:
+    image: ollama/ollama:latest
+    container_name: cco-ollama-init
+    depends_on:
+      ollama:
+        condition: service_healthy
+    volumes:
+      - ollama_data:/root/.ollama
+      - ./ollama:/modelfiles:ro
+    entrypoint: >
+      sh -c "
+        echo '→ Pulling llama3.2 base model...' &&
+        ollama pull llama3.2 &&
+        echo '→ Building cloudcostadvisor custom model...' &&
+        ollama create cloudcostadvisor -f /modelfiles/Modelfile &&
+        echo '✓ cloudcostadvisor model ready!'
+      "
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    networks:
+      - cco-network
+    restart: "no"
+
+  # ─── Backend (FastAPI) ────────────────────────────────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: cco-backend
+    restart: unless-stopped
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - OLLAMA_MODEL=cloudcostadvisor
+      - UPLOAD_DIR=/app/data/uploads
+      - REPORTS_DIR=/app/data/reports
+      - CORS_ORIGINS=["http://localhost","http://localhost:80","http://frontend","http://localhost:3000"]
+      - MAX_FILE_SIZE_MB=20
+    volumes:
+      - backend_data:/app/data
+    ports:
+      - "8001:8000"
+    networks:
+      - cco-network
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+  # ─── Frontend (React + Nginx) ─────────────────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: cco-frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "80:80"
+    networks:
+      - cco-network
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:80/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  ollama_data:
+    name: cco-ollama-data
+  backend_data:
+    name: cco-backend-data
+
+networks:
+  cco-network:
+    name: cco-network
+    driver: bridge
